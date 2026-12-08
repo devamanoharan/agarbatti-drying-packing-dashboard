@@ -3,7 +3,7 @@
 Real-time monitoring dashboard for agarbatti drying using DHT22.
 
 ## Problem
-(un 2 lines)
+Agarbatti making la drying and packing manual ah nadakkudhu, so quality check kashtam. Idhu ku DHT22 sensor use panni drying condition ah live ah monitor panra dashboard build pannirukken.
 
 ## Features
 - Live temperature and humidity
